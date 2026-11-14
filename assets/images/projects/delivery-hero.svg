@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-deliveryherosvg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="380" fill="url(#bg-deliveryherosvg)" rx="12"/>
+  <g opacity="0.08" stroke="#FFFFFF" stroke-width="1">
+    <line x1="0" y1="95" x2="600" y2="95"/>
+    <line x1="0" y1="190" x2="600" y2="190"/>
+    <line x1="0" y1="285" x2="600" y2="285"/>
+  </g>
+  <rect x="70" y="45" width="460" height="290" rx="10" fill="#0B1120" stroke="#334155" stroke-width="2"/>
+  <rect x="70" y="45" width="460" height="36" rx="10" fill="#1E293B"/>
+  <circle cx="95" cy="63" r="5" fill="#EF4444"/>
+  <circle cx="112" cy="63" r="5" fill="#F59E0B"/>
+  <circle cx="129" cy="63" r="5" fill="#10B981"/>
+  <text x="300" y="68" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle">Delivery Hero</text>
+  <rect x="95" y="110" width="410" height="86" rx="8" fill="#1E293B" stroke="#34D399" stroke-width="1.5"/>
+  <text x="115" y="145" fill="#64748B" font-family="system-ui, sans-serif" font-size="12">Last mile</text>
+  <text x="115" y="174" fill="#34D399" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Delivery</text>
+  <text x="95" y="240" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Delivery Hero</text>
+  <text x="95" y="268" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">Product delivery for SupC Solution</text>
+  <rect x="95" y="292" width="92" height="22" rx="11" fill="#1E293B" stroke="#334155"/>
+  <text x="141" y="307" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">SupC</text>
+</svg>
